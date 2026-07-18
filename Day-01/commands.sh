@@ -1,0 +1,16 @@
+- pwd #tells you your current location.
+- ls #shows you the list of current files/folders.
+- cd #changes directories(basically opens a folder)
+- mkdir #creates a folder
+- touch #creates a file
+- nano #edits a file
+- cat #shows a file
+- cp #copies
+- find #finds files
+- grep #finds texts
+- file #identifies the type of a file
+- strings #extracts the only human readable ones
+- sort #sorts the text alphabetically/numerically
+- uniq # filters duplicate lines
+- base64 # encodes/decodes from base64 text
+- echo #prints text
